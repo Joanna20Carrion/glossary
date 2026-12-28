@@ -98,6 +98,7 @@ dev
 development
 DevOps
 DevSecOps
+digest
 DigitalOcean
 directly
 Docs
@@ -148,6 +149,7 @@ González
 good
 Google
 guide
+hash
 help
 Heroku
 hide
@@ -286,6 +288,7 @@ Seokho
 Server
 Serverless
 service
+SHA
 Shift
 sign
 signantes
@@ -310,6 +313,7 @@ subrúbricas
 Subversion
 supercomputadoras
 system
+tag
 tags
 TCP
 technology
