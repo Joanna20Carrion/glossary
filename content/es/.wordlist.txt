@@ -152,6 +152,9 @@ help
 Heroku
 hide
 hipervisor
+host
+hostname
+hosts
 HTTP
 https
 IaaS
@@ -166,6 +169,7 @@ integration
 interface
 io
 IoT
+IP
 issue
 issues
 Jason
